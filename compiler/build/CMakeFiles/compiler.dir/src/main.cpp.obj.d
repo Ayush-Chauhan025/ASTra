@@ -151,4 +151,5 @@ CMakeFiles/compiler.dir/src/main.cpp.obj: \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/ostream_print.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/ostream.tcc \
  C:/msys64/ucrt64/include/c++/16.2.0/istream \
- C:/msys64/ucrt64/include/c++/16.2.0/bits/istream.tcc
+ C:/msys64/ucrt64/include/c++/16.2.0/bits/istream.tcc \
+ C:/Users/ayush/Downloads/ASTra/compiler/include/lexer/Token.h
